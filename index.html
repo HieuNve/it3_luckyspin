@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quay Số Ngẫu Nhiên - Lucky Draw</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="float-decoration decoration-1">🌸</div>
+    <div class="float-decoration decoration-2">🌸</div>
+    <div class="float-decoration decoration-3">🎋</div>
+    <div class="float-decoration decoration-4">🎋</div>
+
+    <div class="container">
+        <div class="main-panel">
+            <div class="header">
+                <h1>🎰 LUCKY DRAW 🎰</h1>
+            </div>
+
+            <div class="prize-info" id="prizeInfo">
+                <div class="prize-name" id="currentPrizeName">Chưa cấu hình</div>
+                <div class="prize-count" id="currentPrizeCount">Vui lòng vào Cài đặt</div>
+            </div>
+
+            <!-- Slot Grid - Multiple boxes that user can click -->
+            <div class="slot-grid-container" id="slotGridContainer">
+                <div class="slot-grid" id="slotGrid">
+                    <!-- Slots will be generated dynamically -->
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-settings" onclick="openSettings()">⚙️ Cài đặt</button>
+            </div>
+
+            <div class="logo">
+                <span class="cherry-blossoms cherry-left">🌸</span>
+                <span class="cherry-blossoms cherry-right">🌸</span>
+            </div>
+        </div>
+
+        <div class="side-panel">
+            <h3>🏆 Danh Sách Trúng Giải</h3>
+            <div class="winners-container" id="winnersContainer">
+                <div class="no-winners">Chưa có người trúng giải</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settingsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>⚙️ Cài Đặt</h2>
+                <button class="btn-close-modal" onclick="closeSettings()">✕</button>
+            </div>
+
+            <!-- File Upload Section -->
+            <div class="settings-section">
+                <h3>📁 Tải Dữ Liệu</h3>
+                <div class="file-upload-area" id="fileUploadArea">
+                    <div class="upload-icon">📂</div>
+                    <div class="upload-text">
+                        <strong>Kéo thả file vào đây</strong><br>
+                        hoặc nhấp để chọn file<br>
+                        <small>(Hỗ trợ: .xlsx, .xls, .txt)</small>
+                    </div>
+                </div>
+                <input type="file" id="fileInput" style="display: none;" accept=".xlsx,.xls,.txt" onchange="handleFileUpload(event)">
+                <div class="file-info" id="fileInfo"></div>
+
+                <!-- Column Selection -->
+                <div class="column-selection" id="columnSelection">
+                    <h4>📋 Chọn cột dữ liệu:</h4>
+                    <div style="background: #e3f2fd; padding: 10px; border-radius: 6px; margin-bottom: 12px; font-size: 0.9em;">
+                        <strong>💡 Gợi ý:</strong> 
+                        <ul style="margin: 5px 0 0 20px; padding: 0;">
+                            <li><strong>Cột đầu tiên</strong>: Mã thẻ (hiển thị khi quay)</li>
+                            <li><strong>Các cột khác</strong>: Thông tin bổ sung (tên, phòng ban...)</li>
+                        </ul>
+                    </div>
+                    <div class="column-list" id="columnList"></div>
+                    
+                    <!-- Filter Section -->
+                    <div class="filter-section" id="filterSection" style="display: none;">
+                        <h4 style="margin-top: 20px;">🔍 Lọc dữ liệu (Tùy chọn):</h4>
+                        <div style="background: #fff3cd; padding: 12px; border-radius: 8px; margin-bottom: 10px;">
+                            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                                <input type="checkbox" id="enableFilter" onchange="toggleFilterOptions()" style="cursor: pointer;">
+                                <span>Chỉ lấy những dòng KHÔNG có giá trị "NO" ở cột chỉ định</span>
+                            </label>
+                        </div>
+                        <div id="filterOptions" style="display: none;">
+                            <label style="display: block; margin-bottom: 5px; font-weight: bold;">Chọn cột để kiểm tra:</label>
+                            <select id="filterColumn" style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;">
+                                <option value="">-- Chọn cột --</option>
+                            </select>
+                            <div style="background: #e8f5e9; padding: 10px; margin-top: 8px; border-radius: 5px; font-size: 0.85em; line-height: 1.5;">
+                                📌 <strong>Logic:</strong><br>
+                                • Dòng có giá trị "NO" → <span style="color: #c62828;">✗ Loại bỏ</span><br>
+                                • Dòng trống hoặc giá trị khác → <span style="color: #2e7d32;">✓ Giữ lại</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="preview-section" id="previewSection">
+                        <div class="preview-label">Xem trước:</div>
+                        <div class="preview-text" id="previewText">Chưa chọn cột nào</div>
+                    </div>
+                    <button class="btn-apply-columns" onclick="applyColumnSelection()">✓ Áp dụng</button>
+                </div>
+
+                <!-- Data Info -->
+                <div class="data-info" id="dataInfo" style="display: none;">
+                    <div class="data-info-item">
+                        <span class="data-info-label">Tổng số mã:</span>
+                        <span class="data-info-value" id="totalNumbers">0</span>
+                    </div>
+                    <div class="data-info-item">
+                        <span class="data-info-label">Đã sử dụng:</span>
+                        <span class="data-info-value" id="usedNumbers">0</span>
+                    </div>
+                    <div class="data-info-item">
+                        <span class="data-info-label">Còn lại:</span>
+                        <span class="data-info-value" id="remainingNumbers">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Settings -->
+            <div class="settings-section">
+                <h3>🎵 Tùy Chọn</h3>
+                <div class="toggle-group">
+                    <div class="toggle-item">
+                        <label>Bỏ mã đã trúng</label>
+                        <div class="toggle-switch active" id="removeWinnerToggle" onclick="toggleSwitch('removeWinnerToggle')"></div>
+                    </div>
+                    <div class="toggle-item">
+                        <label>Sử dụng âm thanh</label>
+                        <div class="toggle-switch active" id="soundToggle" onclick="toggleSwitch('soundToggle')"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-cancel" onclick="closeSettings()">Hủy</button>
+                <button class="btn-save" onclick="saveSettings()">💾 Lưu & Bắt Đầu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
