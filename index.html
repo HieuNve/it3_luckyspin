@@ -3,11 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quay Số Ngẫu Nhiên - Lucky Draw</title>
+    <title>Quay Số Ngẫu Nhiên - Lucky Draw / 幸运抽奖</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Fireworks background -->
+    <div class="fireworks-bg" id="fireworksContainer"></div>
+    
+    <!-- Tết Decorations -->
+    <div class="tet-decorations">
+        <!-- Lanterns -->
+        <div class="lantern lantern-left">🏮</div>
+        <div class="lantern lantern-right">🏮</div>
+
+        <!-- Lucky Money/Envelopes - Using emojis instead of images -->
+        <div class="lucky-envelope envelope-1">🧧</div>
+        <div class="lucky-envelope envelope-2">🧧</div>
+        <div class="lucky-envelope envelope-3">🧧</div>
+        <div class="lucky-envelope envelope-4">🧧</div>
+        
+        <!-- Peach/Apricot Blossoms -->
+        <div class="blossom blossom-1">🌸</div>
+        <div class="blossom blossom-2">🌸</div>
+        <div class="blossom blossom-3">🌺</div>
+        <div class="blossom blossom-4">🌺</div>
+        
+        <!-- Gold Coins -->
+        <div class="gold-coin coin-1">🪙</div>
+        <div class="gold-coin coin-2">🪙</div>
+        <div class="gold-coin coin-3">🪙</div>
+        
+        <!-- Lucky Characters -->
+        <!-- <div class="lucky-char char-phuc">福</div>
+        <div class="lucky-char char-tai">財</div>
+        <div class="lucky-char char-loc">祿</div> -->
+    </div>
+    
     <div class="float-decoration decoration-1">🌸</div>
     <div class="float-decoration decoration-2">🌸</div>
     <div class="float-decoration decoration-3">🎋</div>
@@ -16,23 +48,56 @@
     <div class="container">
         <div class="main-panel">
             <div class="header">
-                <h1>🎰 LUCKY DRAW 🎰</h1>
+                <h1>🎰 LUCKY DRAW / 幸运抽奖 🎰</h1>
             </div>
 
             <div class="prize-info" id="prizeInfo">
-                <div class="prize-name" id="currentPrizeName">Chưa cấu hình</div>
-                <div class="prize-count" id="currentPrizeCount">Vui lòng vào Cài đặt</div>
+                <div class="prize-name" id="currentPrizeName">Chưa cấu hình / 未配置</div>
+                <div class="prize-count" id="currentPrizeCount">Vui lòng vào Cài đặt / 请进入设置</div>
             </div>
 
-            <!-- Slot Grid - Multiple boxes that user can click -->
+            <!-- Main Spinning Area -->
+            <div class="main-spinning-area" id="mainSpinningArea">
+                <div class="spinning-placeholder" id="spinningPlaceholder">
+                    <div class="placeholder-text">Chọn một ô bên dưới để quay<br>选择下方格子开始抽奖</div>
+                </div>
+                <!-- Slot box will fly here when clicked -->
+                <button class="btn-next-prize" id="btnNextPrize" onclick="nextPrize()" style="display: none;">
+                    ➡️ Chuyển giải tiếp theo / 下一个奖项
+                </button>
+            </div>
+
+            <!-- Slot Grid - All boxes at once -->
             <div class="slot-grid-container" id="slotGridContainer">
                 <div class="slot-grid" id="slotGrid">
                     <!-- Slots will be generated dynamically -->
                 </div>
+                
+                <!-- Pagination Controls -->
+                <div class="pagination-controls" id="paginationControls" style="display: none;">
+                    <!-- Pagination buttons will be generated dynamically -->
+                </div>
             </div>
 
-            <div class="controls">
-                <button class="btn btn-settings" onclick="openSettings()">⚙️ Cài đặt</button>
+            <!-- Floating Action Button -->
+            <div class="fab-container">
+                <button class="fab-main" onclick="toggleFabMenu()" id="fabMainBtn">
+                    ⚙️
+                </button>
+                <div class="fab-menu" id="fabMenu">
+                    <button class="fab-option fab-list" onclick="openParticipantsList(); closeFabMenu();">
+                        <span class="fab-icon">📋</span>
+                        <span class="fab-label">Xem danh sách / 查看名单</span>
+                    </button>
+                    <button class="fab-option fab-settings" onclick="openSettings(); closeFabMenu();">
+                        <span class="fab-icon">⚙️</span>
+                        <span class="fab-label">Cài đặt / 设置</span>
+                    </button>
+                    <button class="fab-option fab-reset" onclick="resetGame(); closeFabMenu();">
+                        <span class="fab-icon">🔄</span>
+                        <span class="fab-label">Reset / 重置</span>
+                    </button>
+                </div>
             </div>
 
             <div class="logo">
@@ -42,9 +107,9 @@
         </div>
 
         <div class="side-panel">
-            <h3>🏆 Danh Sách Trúng Giải</h3>
+            <h3>Danh Sách Trúng Giải<br><span style="font-size: 0.85em;">中奖名单</span></h3>
             <div class="winners-container" id="winnersContainer">
-                <div class="no-winners">Chưa có người trúng giải</div>
+                <div class="no-winners">Chưa có người trúng giải<br>暂无中奖者</div>
             </div>
         </div>
     </div>
@@ -53,77 +118,77 @@
     <div class="modal" id="settingsModal">
         <div class="modal-content">
             <div class="modal-header">
-                <h2>⚙️ Cài Đặt</h2>
+                <h2>⚙️ Cài Đặt / 设置</h2>
                 <button class="btn-close-modal" onclick="closeSettings()">✕</button>
             </div>
 
             <!-- File Upload Section -->
             <div class="settings-section">
-                <h3>📁 Tải Dữ Liệu</h3>
+                <h3>📁 Tải Dữ Liệu / 上传数据</h3>
                 <div class="file-upload-area" id="fileUploadArea">
                     <div class="upload-icon">📂</div>
                     <div class="upload-text">
-                        <strong>Kéo thả file vào đây</strong><br>
-                        hoặc nhấp để chọn file<br>
-                        <small>(Hỗ trợ: .xlsx, .xls, .txt)</small>
+                        <strong>Kéo thả file vào đây / 拖放文件到这里</strong><br>
+                        hoặc nhấp để chọn file / 或点击选择文件<br>
+                        <small>(Hỗ trợ / 支持: .xlsx, .xls, .txt, .json)</small>
                     </div>
                 </div>
-                <input type="file" id="fileInput" style="display: none;" accept=".xlsx,.xls,.txt" onchange="handleFileUpload(event)">
+                <input type="file" id="fileInput" style="display: none;" accept=".xlsx,.xls,.txt,.json" onchange="handleFileUpload(event)">
                 <div class="file-info" id="fileInfo"></div>
 
                 <!-- Column Selection -->
                 <div class="column-selection" id="columnSelection">
-                    <h4>📋 Chọn cột dữ liệu:</h4>
+                    <h4>📋 Chọn cột dữ liệu / 选择数据列:</h4>
                     <div style="background: #e3f2fd; padding: 10px; border-radius: 6px; margin-bottom: 12px; font-size: 0.9em;">
-                        <strong>💡 Gợi ý:</strong> 
+                        <strong>💡 Gợi ý / 提示:</strong> 
                         <ul style="margin: 5px 0 0 20px; padding: 0;">
-                            <li><strong>Cột đầu tiên</strong>: Mã thẻ (hiển thị khi quay)</li>
-                            <li><strong>Các cột khác</strong>: Thông tin bổ sung (tên, phòng ban...)</li>
+                            <li><strong>Cột đầu tiên / 第一列</strong>: Mã thẻ (hiển thị khi quay) / 卡号(抽奖时显示)</li>
+                            <li><strong>Các cột khác / 其他列</strong>: Thông tin bổ sung (tên, phòng ban...) / 附加信息(姓名、部门...)</li>
                         </ul>
                     </div>
                     <div class="column-list" id="columnList"></div>
                     
                     <!-- Filter Section -->
                     <div class="filter-section" id="filterSection" style="display: none;">
-                        <h4 style="margin-top: 20px;">🔍 Lọc dữ liệu (Tùy chọn):</h4>
+                        <h4 style="margin-top: 20px;">🔍 Lọc dữ liệu (Tùy chọn) / 筛选数据(可选):</h4>
                         <div style="background: #fff3cd; padding: 12px; border-radius: 8px; margin-bottom: 10px;">
                             <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
                                 <input type="checkbox" id="enableFilter" onchange="toggleFilterOptions()" style="cursor: pointer;">
-                                <span>Chỉ lấy những dòng KHÔNG có giá trị "NO" ở cột chỉ định</span>
+                                <span>Chỉ lấy những dòng KHÔNG có giá trị "NO" ở cột chỉ định<br>仅保留指定列中没有"NO"值的行</span>
                             </label>
                         </div>
                         <div id="filterOptions" style="display: none;">
-                            <label style="display: block; margin-bottom: 5px; font-weight: bold;">Chọn cột để kiểm tra:</label>
+                            <label style="display: block; margin-bottom: 5px; font-weight: bold;">Chọn cột để kiểm tra / 选择要检查的列:</label>
                             <select id="filterColumn" style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;">
-                                <option value="">-- Chọn cột --</option>
+                                <option value="">-- Chọn cột / 选择列 --</option>
                             </select>
                             <div style="background: #e8f5e9; padding: 10px; margin-top: 8px; border-radius: 5px; font-size: 0.85em; line-height: 1.5;">
-                                📌 <strong>Logic:</strong><br>
-                                • Dòng có giá trị "NO" → <span style="color: #c62828;">✗ Loại bỏ</span><br>
-                                • Dòng trống hoặc giá trị khác → <span style="color: #2e7d32;">✓ Giữ lại</span>
+                                📌 <strong>Logic / 逻辑:</strong><br>
+                                • Dòng có giá trị "NO" / 值为"NO"的行 → <span style="color: #c62828;">✗ Loại bỏ / 移除</span><br>
+                                • Dòng trống hoặc giá trị khác / 空值或其他值的行 → <span style="color: #2e7d32;">✓ Giữ lại / 保留</span>
                             </div>
                         </div>
                     </div>
                     
                     <div class="preview-section" id="previewSection">
-                        <div class="preview-label">Xem trước:</div>
-                        <div class="preview-text" id="previewText">Chưa chọn cột nào</div>
+                        <div class="preview-label">Xem trước / 预览:</div>
+                        <div class="preview-text" id="previewText">Chưa chọn cột nào / 未选择任何列</div>
                     </div>
-                    <button class="btn-apply-columns" onclick="applyColumnSelection()">✓ Áp dụng</button>
+                    <button class="btn-apply-columns" onclick="applyColumnSelection()">✓ Áp dụng / 应用</button>
                 </div>
 
                 <!-- Data Info -->
                 <div class="data-info" id="dataInfo" style="display: none;">
                     <div class="data-info-item">
-                        <span class="data-info-label">Tổng số mã:</span>
+                        <span class="data-info-label">Tổng số mã / 总数:</span>
                         <span class="data-info-value" id="totalNumbers">0</span>
                     </div>
                     <div class="data-info-item">
-                        <span class="data-info-label">Đã sử dụng:</span>
+                        <span class="data-info-label">Đã sử dụng / 已使用:</span>
                         <span class="data-info-value" id="usedNumbers">0</span>
                     </div>
                     <div class="data-info-item">
-                        <span class="data-info-label">Còn lại:</span>
+                        <span class="data-info-label">Còn lại / 剩余:</span>
                         <span class="data-info-value" id="remainingNumbers">0</span>
                     </div>
                 </div>
@@ -131,26 +196,169 @@
 
             <!-- Other Settings -->
             <div class="settings-section">
-                <h3>🎵 Tùy Chọn</h3>
+                <h3>🎵 Tùy Chọn / 选项</h3>
                 <div class="toggle-group">
                     <div class="toggle-item">
-                        <label>Bỏ mã đã trúng</label>
+                        <label>Bỏ mã đã trúng / 移除中奖号码</label>
                         <div class="toggle-switch active" id="removeWinnerToggle" onclick="toggleSwitch('removeWinnerToggle')"></div>
                     </div>
                     <div class="toggle-item">
-                        <label>Sử dụng âm thanh</label>
+                        <label>Sử dụng âm thanh / 使用声音</label>
                         <div class="toggle-switch active" id="soundToggle" onclick="toggleSwitch('soundToggle')"></div>
                     </div>
                 </div>
             </div>
 
             <div class="modal-footer">
-                <button class="btn-cancel" onclick="closeSettings()">Hủy</button>
-                <button class="btn-save" onclick="saveSettings()">💾 Lưu & Bắt Đầu</button>
+                <button class="btn-cancel" onclick="closeSettings()">Hủy / 取消</button>
+                <button class="btn-save" onclick="saveSettings()">💾 Lưu & Bắt đầu / 保存并开始</button>
             </div>
         </div>
     </div>
 
     <script src="script.js"></script>
+    <!-- Participants List Modal -->
+    <!-- Participants List Modal -->
+<div class="modal" id="participantsModal">
+    <div class="modal-content participants-modal-content">
+        <!-- Header with gradient -->
+        <div class="modal-header participants-header">
+            <div class="header-content">
+                <div class="header-icon">📋</div>
+                <div class="header-text">
+                    <h2>Danh Sách Người Tham Gia</h2>
+                    <p>参与者名单</p>
+                </div>
+            </div>
+            <button class="btn-close-modal" onclick="closeParticipantsList()">✕</button>
+        </div>
+
+        <!-- Statistics Cards with modern design -->
+        <div class="participants-stats">
+            <div class="stat-card stat-total">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <div class="stat-value" id="statsTotal">0</div>
+                    <div class="stat-label">Tổng số<br><span>总数</span></div>
+                </div>
+                <div class="stat-bg-icon">👥</div>
+            </div>
+            
+            <div class="stat-card stat-available">
+                <div class="stat-icon">✓</div>
+                <div class="stat-info">
+                    <div class="stat-value" id="statsAvailable">0</div>
+                    <div class="stat-label">Còn lại<br><span>剩余</span></div>
+                </div>
+                <div class="stat-bg-icon">✓</div>
+            </div>
+            
+            <div class="stat-card stat-won">
+                <div class="stat-icon">🎁</div>
+                <div class="stat-info">
+                    <div class="stat-value" id="statsWon">0</div>
+                    <div class="stat-label">Đã trúng<br><span>已中奖</span></div>
+                </div>
+                <div class="stat-bg-icon">🎁</div>
+            </div>
+        </div>
+
+        <!-- Search and Filter Section -->
+        <div class="participants-controls">
+            <div class="search-container">
+                <div class="search-box-wrapper">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="participantsSearchInput" 
+                           class="search-input"
+                           placeholder="Tìm kiếm mã thẻ, tên... / 搜索卡号、姓名..." 
+                           onkeyup="filterParticipantsList()">
+                    <button class="clear-search-btn" id="clearSearchBtn" onclick="clearSearch()" style="display: none;">
+                        <span>✕</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="filter-tabs">
+                <button class="filter-tab active" onclick="filterByStatus('all')" data-filter="all">
+                    <span class="tab-icon">📋</span>
+                    <span class="tab-text">Tất cả</span>
+                    <span class="tab-badge" id="countAll">0</span>
+                </button>
+                <button class="filter-tab" onclick="filterByStatus('available')" data-filter="available">
+                    <span class="tab-icon">✓</span>
+                    <span class="tab-text">Còn lại</span>
+                    <span class="tab-badge" id="countAvailable">0</span>
+                </button>
+                <button class="filter-tab" onclick="filterByStatus('won')" data-filter="won">
+                    <span class="tab-icon">🎁</span>
+                    <span class="tab-text">Đã trúng</span>
+                    <span class="tab-badge" id="countWon">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Participants List -->
+        <div class="participants-list-wrapper">
+            <div class="participants-list" id="participantsList">
+                <!-- List will be generated dynamically -->
+            </div>
+        </div>
+
+        <!-- Footer with actions -->
+        <div class="modal-footer participants-footer">
+            <button class="btn-action btn-export" onclick="exportParticipantsList()">
+                <span class="btn-icon">📥</span>
+                <span class="btn-text">Xuất Excel / 导出Excel</span>
+            </button>
+            <button class="btn-action btn-close-secondary" onclick="closeParticipantsList()">
+                <span class="btn-icon">✕</span>
+                <span class="btn-text">Đóng / 关闭</span>
+            </button>
+        </div>
+    </div>
+</div>
 </body>
 </html>
+<!-- Config Bonus Prize Modal -->
+<div class="modal" id="bonusPrizeModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Cấu Hình Giải May Mắn / 配置幸运奖</h2>
+            <button class="btn-close-modal" onclick="closeBonusPrizeConfig()">✕</button>
+        </div>
+        
+        <div class="settings-section">
+            <div class="bonus-info-card">
+                <div class="info-icon">📊</div>
+                <div class="info-content">
+                    <div class="info-label">Số người chưa trúng giải / 未中奖人数</div>
+                    <div class="info-value" id="remainingCount">0</div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="bonusPrizeName">Tên giải / 奖项名称:</label>
+                <input type="text" id="bonusPrizeName" value="Giải May Mắn / 幸运奖" 
+                       placeholder="Nhập tên giải / 输入奖项名称">
+            </div>
+            
+            <div class="form-group">
+                <label for="bonusPrizeCount">Số lượng giải / 奖项数量:</label>
+                <input type="number" id="bonusPrizeCount" min="1" value="1" 
+                       placeholder="Nhập số lượng / 输入数量">
+                <small class="hint-text">Tối đa: <span id="maxBonusCount">0</span> người</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="bonusPrizeAmount">Giá trị giải (VNĐ) - Tùy chọn / 奖金(选填):</label>
+                <input type="number" id="bonusPrizeAmount" min="0" step="10000" 
+                       placeholder="VD: 100000">
+            </div>
+        </div>
+        
+        <div class="modal-footer">
+            <button class="btn-cancel" onclick="closeBonusPrizeConfig()">Hủy / 取消</button>
+            <button class="btn-save" id="btnCreateBonusPrize" onclick="createBonusPrize()">✓ Tạo giải / 创建奖项</button>
+        </div>
+    </div>
+</div>

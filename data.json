@@ -1,0 +1,991 @@
+{
+  "participantsData": [
+    {
+      "cardId": "V0937804",
+      "fullInfo": "V0937804 - Nguyễn Thị Hồng Nhung - 阮氏紅絨"
+    },
+    {
+      "cardId": "V0997205",
+      "fullInfo": "V0997205 - Nguyễn Thị Nguyệt - 阮氏月"
+    },
+    {
+      "cardId": "V1036209",
+      "fullInfo": "V1036209 - Nguyễn Văn Thư - 阮文書"
+    },
+    {
+      "cardId": "V1019801",
+      "fullInfo": "V1019801 - Nguyễn Thị Mai - 阮氏梅"
+    },
+    {
+      "cardId": "V3246989",
+      "fullInfo": "V3246989 - Tạ Đình Thịnh - 謝庭盛"
+    },
+    {
+      "cardId": "V3225683",
+      "fullInfo": "V3225683 - Nguyễn Văn Thể - 阮文世"
+    },
+    {
+      "cardId": "V1013676",
+      "fullInfo": "V1013676 - Nguyễn Văn Tuấn - 阮文俊"
+    },
+    {
+      "cardId": "V0999113",
+      "fullInfo": "V0999113 - Nguyễn Thị Hồng Linh - 阮氏紅玲"
+    },
+    {
+      "cardId": "V3238422",
+      "fullInfo": "V3238422 - Lương Văn Hoàn - 良文環"
+    },
+    {
+      "cardId": "V3225684",
+      "fullInfo": "V3225684 - Nguyễn Đình Minh Hiếu - 阮庭明孝"
+    },
+    {
+      "cardId": "V1038047",
+      "fullInfo": "V1038047 - Trịnh Quang Toàn - 鄭光英"
+    },
+    {
+      "cardId": "V1055771",
+      "fullInfo": "V1055771 - Triệu Tòn Sênh - 趙遵生"
+    },
+    {
+      "cardId": "V3224097",
+      "fullInfo": "V3224097 - Nguyễn Văn Hợp - 阮文合"
+    },
+    {
+      "cardId": "V0957277",
+      "fullInfo": "V0957277 - Nguyễn Đình Mười - 阮庭十"
+    },
+    {
+      "cardId": "V1013895",
+      "fullInfo": "V1013895 - Đỗ Thị Khánh Linh - 杜氏慶鈴"
+    },
+    {
+      "cardId": "V0938314",
+      "fullInfo": "V0938314 - Trần Văn Long - 陳文龍"
+    },
+    {
+      "cardId": "V0973402",
+      "fullInfo": "V0973402 - Đặng Văn Quyết - 鄧文決"
+    },
+    {
+      "cardId": "V0990926",
+      "fullInfo": "V0990926 - Nguyễn Quang Triển - 阮光展"
+    },
+    {
+      "cardId": "V1036168",
+      "fullInfo": "V1036168 - Nguyễn Hồng Điệp - 阮紅蝶"
+    },
+    {
+      "cardId": "V0957268",
+      "fullInfo": "V0957268 - Trần Hồng Chơn - 陳紅鄭"
+    },
+    {
+      "cardId": "V3252271",
+      "fullInfo": "V3252271 - Hoàng Trường Giang - 黃長江"
+    },
+    {
+      "cardId": "V3252272",
+      "fullInfo": "V3252272 - Phạm Trần Anh Đức - 范陳英德"
+    },
+    {
+      "cardId": "V1009027",
+      "fullInfo": "V1009027 - Nguyễn Văn Thành Phúc - 阮文成福"
+    },
+    {
+      "cardId": "V3200065",
+      "fullInfo": "V3200065 - Ninh Thị Bích - 寧氏碧"
+    },
+    {
+      "cardId": "V3234910",
+      "fullInfo": "V3234910 - Lê Văn Duẩn - 黎文筍"
+    },
+    {
+      "cardId": "V1034675",
+      "fullInfo": "V1034675 - Nguyễn Thành Linh - 阮成玲"
+    },
+    {
+      "cardId": "V3234909",
+      "fullInfo": "V3234909 - Kim Tuấn Huy - 金俊輝"
+    },
+    {
+      "cardId": "V1092606",
+      "fullInfo": "V1092606 - Phan Xuân An - 潘春安"
+    },
+    {
+      "cardId": "V1013029",
+      "fullInfo": "V1013029 - Nguyễn Anh Tuấn - 阮英俊"
+    },
+    {
+      "cardId": "V3236400",
+      "fullInfo": "V3236400 - Nguyễn Quang Linh - 阮光玲"
+    },
+    {
+      "cardId": "V1092898",
+      "fullInfo": "V1092898 - Nguyễn Thị Thu Hoài - 阮氏秋懷"
+    },
+    {
+      "cardId": "V1011723",
+      "fullInfo": "V1011723 - Nguyễn Thế Thùy - 阮世垂"
+    },
+    {
+      "cardId": "V1044230",
+      "fullInfo": "V1044230 - Nguyễn Thịnh Chiến - 阮盛戰"
+    },
+    {
+      "cardId": "V1049420",
+      "fullInfo": "V1049420 - Phan Văn Hải - 潘文海"
+    },
+    {
+      "cardId": "V1009351",
+      "fullInfo": "V1009351 - Nguyễn Thị An - 阮氏安"
+    },
+    {
+      "cardId": "V1053558",
+      "fullInfo": "V1053558 - Nguyễn Văn Hiếu - 阮文孝"
+    },
+    {
+      "cardId": "V1092480",
+      "fullInfo": "V1092480 - Nguyễn Văn Dương - 阮文陽"
+    },
+    {
+      "cardId": "V3204334",
+      "fullInfo": "V3204334 - Lưu Viết Nghĩa - 劉日義"
+    },
+    {
+      "cardId": "V3234911",
+      "fullInfo": "V3234911 - Dương Minh Hiếu - 陽明孝"
+    },
+    {
+      "cardId": "V3203088",
+      "fullInfo": "V3203088 - Trương Thị Trà My - 張氏茶湄"
+    },
+    {
+      "cardId": "V3246915",
+      "fullInfo": "V3246915 - Nguyễn Anh Quân - 阮英軍"
+    },
+    {
+      "cardId": "V1099670",
+      "fullInfo": "V1099670 - Nguyễn Thị Thu Trang - 阮氏秋莊"
+    },
+    {
+      "cardId": "F1338261",
+      "fullInfo": "F1338261 - LIN RUI SHEN - 林睿燊"
+    },
+    {
+      "cardId": "F1335074",
+      "fullInfo": "F1335074 - WU LIANG FEN - 吳靚芬"
+    },
+    {
+      "cardId": "F1331849",
+      "fullInfo": "F1331849 - QIU HIU - 邱辉"
+    },
+    {
+      "cardId": "F1335843",
+      "fullInfo": "F1335843 - PENG JIANG FENG - 彭江峰"
+    },
+    {
+      "cardId": "F1339355",
+      "fullInfo": "F1339355 - ZHANG XIANG HUI - 张祥辉"
+    },
+    {
+      "cardId": "F1335848",
+      "fullInfo": "F1335848 - HUANG SHUN PENG - 黄顺鹏"
+    },
+    {
+      "cardId": "F1333517",
+      "fullInfo": "F1333517 - SUN HUI - 孫慧"
+    },
+    {
+      "cardId": "F1331841",
+      "fullInfo": "F1331841 - WANG ZHE - 王哲"
+    },
+    {
+      "cardId": "F1335367",
+      "fullInfo": "F1335367 - CHEN ZHOU - 陳周"
+    },
+    {
+      "cardId": "F1334097",
+      "fullInfo": "F1334097 - DING KUN - 丁坤"
+    },
+    {
+      "cardId": "F1338272",
+      "fullInfo": "F1338272 - QUAN FEN HUI - 全芬輝"
+    },
+    {
+      "cardId": "F1335849",
+      "fullInfo": "F1335849 - LIANG TAO - 梁濤"
+    },
+    {
+      "cardId": "F1338273",
+      "fullInfo": "F1338273 - ZHANG JIA JIE - 張家傑"
+    },
+    {
+      "cardId": "F1337318",
+      "fullInfo": "F1337318 - CHEN WU LONG - 陳武龍"
+    },
+    {
+      "cardId": "F1338191",
+      "fullInfo": "F1338191 - YU KANG XIN - 余康鑫"
+    },
+    {
+      "cardId": "F1338341",
+      "fullInfo": "F1338341 - HUANG JIN RONG - 黃錦榮"
+    },
+    {
+      "cardId": "F1322296",
+      "fullInfo": "F1322296 - LIANG ZHONG LI - 梁忠礼"
+    },
+    {
+      "cardId": "F1335263",
+      "fullInfo": "F1335263 - ZHONG WEI - 鐘微"
+    },
+    {
+      "cardId": "F1334250",
+      "fullInfo": "F1334250 - KE YANG LIN - 柯楊林"
+    },
+    {
+      "cardId": "F1336741",
+      "fullInfo": "F1336741 - ZHU MING - 朱明"
+    },
+    {
+      "cardId": "G7050760",
+      "fullInfo": "G7050760 - XI XIAN DONG - 奚賢東"
+    },
+    {
+      "cardId": "V1092479",
+      "fullInfo": "V1092479 - Lưu Tuấn Đạt - 留俊達"
+    },
+    {
+      "cardId": "V3204339",
+      "fullInfo": "V3204339 - Ngô Hương Giang - 吳香江"
+    },
+    {
+      "cardId": "V1099653",
+      "fullInfo": "V1099653 - Nguyễn Thị Minh Thu - 阮氏明秋"
+    },
+    {
+      "cardId": "V1901239",
+      "fullInfo": "V1901239 - Nguyễn Văn Tùng - 阮文松"
+    },
+    {
+      "cardId": "V1029275",
+      "fullInfo": "V1029275 - Đào Thị Khánh Ngân - 陶氏慶銀"
+    },
+    {
+      "cardId": "V3234904",
+      "fullInfo": "V3234904 - Nguyễn Đình Thảo - 阮庭草"
+    },
+    {
+      "cardId": "V3252270",
+      "fullInfo": "V3252270 - Nguyễn Văn Tuấn - 阮文俊"
+    },
+    {
+      "cardId": "V3238421",
+      "fullInfo": "V3238421 - Trần Tuyết Anh - 陳雪英"
+    },
+    {
+      "cardId": "V3236392",
+      "fullInfo": "V3236392 - Trần Văn Cường - 陳文強"
+    },
+    {
+      "cardId": "V3252267",
+      "fullInfo": "V3252267 - Trần Đức Hiếu - 陳德孝"
+    },
+    {
+      "cardId": "F1333510",
+      "fullInfo": "F1333510 - Ou Yang Shun - 歐陽順"
+    },
+    {
+      "cardId": "F1323895",
+      "fullInfo": "F1323895 - XIAO WAN XIANG - 肖萬享"
+    },
+    {
+      "cardId": "V1013881",
+      "fullInfo": "V1013881 - Trần Thị Thùy Trang - 陳氏垂莊"
+    },
+    {
+      "cardId": "V1055447",
+      "fullInfo": "V1055447 - Đoàn Thị Mai Lan - 段氏梅蘭"
+    },
+    {
+      "cardId": "V3228766",
+      "fullInfo": "V3228766 - Tạ Thị Ánh - 謝氏映"
+    }
+  ],
+  "excelRawData": [
+    [
+      1,
+      828231,
+      "Joe Lin",
+      "林祺釗",
+      "資深經理",
+      "NO"
+    ],
+    [
+      2,
+      "V1005351",
+      "Phạm Văn Quyết",
+      "范文决",
+      "專理",
+      "NO"
+    ],
+    [
+      3,
+      "V0932593",
+      "Tô Văn Thắng",
+      "蘇文勝",
+      "課長",
+      "NO"
+    ],
+    [
+      4,
+      "V0937804",
+      "Nguyễn Thị Hồng Nhung",
+      "阮氏紅絨"
+    ],
+    [
+      5,
+      "V0997205",
+      "Nguyễn Thị Nguyệt",
+      "阮氏月"
+    ],
+    [
+      6,
+      "V1036209",
+      "Nguyễn Văn Thư",
+      "阮文書"
+    ],
+    [
+      7,
+      "V1019801",
+      "Nguyễn Thị Mai",
+      "阮氏梅"
+    ],
+    [
+      8,
+      "V3246989",
+      "Tạ Đình Thịnh",
+      "謝庭盛"
+    ],
+    [
+      9,
+      "V3225683",
+      "Nguyễn Văn Thể",
+      "阮文世"
+    ],
+    [
+      10,
+      "V1013676",
+      "Nguyễn Văn Tuấn",
+      "阮文俊"
+    ],
+    [
+      11,
+      "V0999113",
+      "Nguyễn Thị Hồng Linh",
+      "阮氏紅玲"
+    ],
+    [
+      12,
+      "V3238422",
+      "Lương Văn Hoàn",
+      "良文環"
+    ],
+    [
+      13,
+      "V3225684",
+      "Nguyễn Đình Minh Hiếu",
+      "阮庭明孝"
+    ],
+    [
+      14,
+      "V1013675",
+      "Nguyễn Văn Thơm ",
+      "阮文香",
+      "Đi công tác",
+      "NO"
+    ],
+    [
+      15,
+      "V1038047",
+      "Trịnh Quang Toàn",
+      "鄭光英"
+    ],
+    [
+      16,
+      "V1055771",
+      "Triệu Tòn Sênh",
+      "趙遵生"
+    ],
+    [
+      17,
+      "V3224097",
+      "Nguyễn Văn Hợp",
+      "阮文合"
+    ],
+    [
+      18,
+      "V0957277",
+      "Nguyễn Đình Mười",
+      "阮庭十"
+    ],
+    [
+      19,
+      "V1013894",
+      "Hoàng Anh Tú",
+      "黃英秀",
+      "Đi công tác",
+      "NO"
+    ],
+    [
+      20,
+      "V1013895",
+      "Đỗ Thị Khánh Linh",
+      "杜氏慶鈴"
+    ],
+    [
+      21,
+      "V0938314",
+      "Trần Văn Long",
+      "陳文龍"
+    ],
+    [
+      22,
+      "V0973402",
+      "Đặng Văn Quyết",
+      "鄧文決"
+    ],
+    [
+      23,
+      "V0990926",
+      "Nguyễn Quang Triển",
+      "阮光展"
+    ],
+    [
+      24,
+      "V1036168",
+      "Nguyễn Hồng Điệp",
+      "阮紅蝶"
+    ],
+    [
+      25,
+      "V0957268",
+      "Trần Hồng Chơn",
+      "陳紅鄭"
+    ],
+    [
+      26,
+      "V3252271",
+      "Hoàng Trường Giang",
+      "黃長江"
+    ],
+    [
+      27,
+      "V3252272",
+      "Phạm Trần Anh Đức",
+      "范陳英德"
+    ],
+    [
+      28,
+      "V1011721",
+      "Nguyễn Văn Trung",
+      "阮文中",
+      "課長",
+      "NO"
+    ],
+    [
+      29,
+      "V1009027",
+      "Nguyễn Văn Thành Phúc ",
+      "阮文成福"
+    ],
+    [
+      30,
+      "V3200065",
+      "Ninh Thị Bích",
+      "寧氏碧"
+    ],
+    [
+      31,
+      "V3234910",
+      "Lê Văn Duẩn",
+      "黎文筍"
+    ],
+    [
+      32,
+      "V1034675",
+      "Nguyễn Thành Linh",
+      "阮成玲 "
+    ],
+    [
+      33,
+      "V3234909",
+      "Kim Tuấn Huy",
+      "金俊輝"
+    ],
+    [
+      34,
+      "V1092606",
+      "Phan Xuân An",
+      "潘春安"
+    ],
+    [
+      35,
+      "V1013029",
+      "Nguyễn Anh Tuấn",
+      "阮英俊 "
+    ],
+    [
+      36,
+      "V3236400",
+      "Nguyễn Quang Linh",
+      "阮光玲"
+    ],
+    [
+      37,
+      "V1092898",
+      "Nguyễn Thị Thu Hoài",
+      "阮氏秋懷"
+    ],
+    [
+      38,
+      "V1011723",
+      "Nguyễn Thế Thùy",
+      "阮世垂"
+    ],
+    [
+      39,
+      "V1044230",
+      "Nguyễn Thịnh Chiến",
+      "阮盛戰"
+    ],
+    [
+      40,
+      "V1049420",
+      "Phan Văn Hải",
+      "潘文海"
+    ],
+    [
+      41,
+      "V1012007 ",
+      "Nguyễn Hữu Tuấn",
+      "阮友俊 ",
+      "課長",
+      "NO"
+    ],
+    [
+      42,
+      "V1009351",
+      "Nguyễn Thị An",
+      "阮氏安"
+    ],
+    [
+      43,
+      "V1053558",
+      "Nguyễn Văn Hiếu",
+      "阮文孝"
+    ],
+    [
+      44,
+      "V1092480",
+      "Nguyễn Văn Dương",
+      "阮文陽"
+    ],
+    [
+      45,
+      "V3204334",
+      "Lưu Viết Nghĩa",
+      "劉日義"
+    ],
+    [
+      46,
+      "V3234911",
+      "Dương Minh Hiếu",
+      "陽明孝"
+    ],
+    [
+      47,
+      "V3203088",
+      "Trương Thị Trà My",
+      "張氏茶湄"
+    ],
+    [
+      48,
+      "V3246915",
+      "Nguyễn Anh Quân",
+      "阮英軍"
+    ],
+    [
+      49,
+      "V1099670",
+      "Nguyễn Thị Thu Trang",
+      "阮氏秋莊"
+    ],
+    [
+      50,
+      "V1903498",
+      "Ngô Tiến Phương",
+      "吳進芳",
+      "SV thực tập",
+      "NO"
+    ],
+    [
+      51,
+      "V1903499",
+      "Nguyễn Văn Tuấn",
+      "阮文俊",
+      "SV thực tập",
+      "NO"
+    ],
+    [
+      52,
+      "V1903500",
+      "Hà Hồng Như",
+      "河紅如",
+      "SV thực tập",
+      "NO"
+    ],
+    [
+      53,
+      "V1903514",
+      "Lưu Văn Nghĩa",
+      "劉文義",
+      "SV thực tập",
+      "NO"
+    ],
+    [
+      54,
+      "V1903516",
+      "Nguyễn Vũ Hiếu",
+      "阮武孝",
+      "SV thực tập",
+      "NO"
+    ],
+    [
+      55,
+      "F2825486",
+      "KUANG XING LONG",
+      "況興龍",
+      "副理",
+      "NO"
+    ],
+    [
+      56,
+      "F1321402",
+      "JIN FAN FAN",
+      "金翻翻",
+      "專理",
+      "NO"
+    ],
+    [
+      57,
+      "F1302788",
+      "WANG SHU HUAN",
+      "王書煥",
+      "課長",
+      "NO"
+    ],
+    [
+      58,
+      "F1338261",
+      "LIN RUI SHEN",
+      "林睿燊"
+    ],
+    [
+      59,
+      "F1335074",
+      "WU LIANG FEN",
+      "吳靚芬"
+    ],
+    [
+      60,
+      "F1331849",
+      "QIU HIU",
+      "邱辉"
+    ],
+    [
+      61,
+      "F1335843",
+      "PENG JIANG FENG",
+      "彭江峰"
+    ],
+    [
+      62,
+      "F1339355",
+      "ZHANG XIANG HUI",
+      "张祥辉"
+    ],
+    [
+      63,
+      "F1335848",
+      "HUANG SHUN PENG",
+      "黄顺鹏"
+    ],
+    [
+      64,
+      "F1333517",
+      "SUN HUI",
+      "孫慧"
+    ],
+    [
+      65,
+      "F1331841",
+      "WANG ZHE",
+      "王哲"
+    ],
+    [
+      66,
+      "F1335367",
+      "CHEN ZHOU",
+      "陳周"
+    ],
+    [
+      67,
+      "F1334097",
+      "DING KUN",
+      "丁坤"
+    ],
+    [
+      68,
+      "F1338272",
+      "QUAN FEN HUI",
+      "全芬輝"
+    ],
+    [
+      69,
+      "F1334297",
+      "LE ZHI XING",
+      "樂志星",
+      "課長",
+      "NO"
+    ],
+    [
+      70,
+      "F1335849",
+      "LIANG TAO",
+      "梁濤"
+    ],
+    [
+      71,
+      "F1338273",
+      "ZHANG JIA JIE",
+      "張家傑"
+    ],
+    [
+      72,
+      "F1337318",
+      "CHEN WU LONG",
+      "陳武龍"
+    ],
+    [
+      73,
+      "F1338191",
+      "YU KANG XIN",
+      "余康鑫"
+    ],
+    [
+      74,
+      "F1338341",
+      "HUANG JIN RONG",
+      "黃錦榮"
+    ],
+    [
+      75,
+      "F1322296",
+      "LIANG ZHONG LI",
+      "梁忠礼"
+    ],
+    [
+      76,
+      "F1335263",
+      "ZHONG WEI",
+      "鐘微"
+    ],
+    [
+      77,
+      "F1334250",
+      "KE YANG LIN",
+      "柯楊林"
+    ],
+    [
+      78,
+      "F1336741",
+      "ZHU MING",
+      "朱明"
+    ],
+    [
+      79,
+      "F1327926",
+      "YU JIE",
+      "喻杰",
+      "課長",
+      "NO"
+    ],
+    [
+      80,
+      "F2834329",
+      "PAN KE HUI",
+      "潘可輝",
+      "課長",
+      "NO"
+    ],
+    [
+      81,
+      "G7050760",
+      "XI XIAN DONG",
+      "奚賢東"
+    ],
+    [
+      82,
+      "V1092479",
+      "Lưu Tuấn Đạt",
+      "留俊達",
+      "B2B"
+    ],
+    [
+      83,
+      "V3204339",
+      "Ngô Hương Giang",
+      "吳香江",
+      "BI"
+    ],
+    [
+      84,
+      "V1099653",
+      "Nguyễn Thị Minh Thu",
+      "阮氏明秋",
+      "BI"
+    ],
+    [
+      85,
+      "V1901239",
+      "Nguyễn Văn Tùng",
+      "阮文松",
+      "BI"
+    ],
+    [
+      86,
+      "V1029275",
+      "Đào Thị Khánh Ngân",
+      "陶氏慶銀",
+      "BI"
+    ],
+    [
+      87,
+      "V3234904",
+      "Nguyễn Đình Thảo",
+      "阮庭草",
+      "BI"
+    ],
+    [
+      88,
+      "V3252270",
+      "Nguyễn Văn Tuấn",
+      "阮文俊",
+      "BI"
+    ],
+    [
+      89,
+      "V3238421",
+      "Trần Tuyết Anh",
+      "陳雪英",
+      "AI"
+    ],
+    [
+      90,
+      "V3236392",
+      "Trần Văn Cường",
+      "陳文強",
+      "AI"
+    ],
+    [
+      91,
+      "V3252267",
+      "Trần Đức Hiếu",
+      "陳德孝",
+      "AI"
+    ],
+    [
+      92,
+      "F1333510",
+      "Ou Yang Shun",
+      "歐陽順",
+      "BI"
+    ],
+    [
+      93,
+      "F1335029",
+      "Yan Li Ping",
+      "嚴利平",
+      "AI",
+      "NO"
+    ],
+    [
+      94,
+      "V1903497",
+      "Đỗ Thị Thu Hoa",
+      "杜氏秋華",
+      "BI (Thực tập)",
+      "NO"
+    ],
+    [
+      95,
+      835017,
+      "HUANG ZI HENG",
+      "黃梓恆",
+      "Leader",
+      "NO"
+    ],
+    [
+      96,
+      "F1323895",
+      "XIAO WAN XIANG",
+      "肖萬享",
+      "資安"
+    ],
+    [
+      97,
+      "V1013881",
+      "Trần Thị Thùy Trang",
+      "陳氏垂莊",
+      "資安"
+    ],
+    [
+      98,
+      "V1055447",
+      "Đoàn Thị Mai Lan",
+      "段氏梅蘭",
+      "資安"
+    ],
+    [
+      99,
+      "V3228766",
+      "Tạ Thị Ánh",
+      "謝氏映",
+      "資安"
+    ],
+    [
+      100,
+      "V1903503",
+      "Đào Duy Thanh",
+      "陶維清",
+      "資安 (Thực tập)",
+      "NO"
+    ]
+  ],
+  "excelHeaders": [
+    " STT 序号",
+    "Mã thẻ 工号 ",
+    "Tên tiếng Việt越南名字",
+    "Tên tiếng Trung 中文名字",
+    "Ghi chú 备注",
+    "Bốc thăm 抽奖"
+  ],
+  "selectedColumns": [
+    1,
+    2,
+    3
+  ],
+  "exportDate": "2026-01-02T07:45:49.117Z"
+}
